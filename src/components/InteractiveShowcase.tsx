@@ -12,20 +12,21 @@ export default function InteractiveShowcase(){
         <div className="flex flex-col lg:flex-row gap-8 lg:gap-10">
           {/* nav */}
           <div className="lg:w-[340px] shrink-0">
-            <div className="text-[11px] tracking-[0.2em] uppercase font-semibold text-[#6B3A1E]">Interactive Showcase</div>
+            <div className="text-[11px] tracking-[0.2em] uppercase font-semibold text-[#6B3A1E]">Interactive Showcase <span className="hindi tracking-normal text-[13px]">अपनी पसंद चुनें</span></div>
             <h3 className="mt-2 font-serif text-[28px] leading-none tracking-[-0.02em] text-[#2A1A12]">Choose your<br/>wholesomeness.</h3>
             <div className="mt-6 flex lg:flex-col gap-2 overflow-auto no-scrollbar pb-2 lg:pb-0 snap-x">
               {products.map((prod, idx)=>(
                 <button
                   key={prod.slug}
                   onClick={()=>setActive(idx)}
-                  className={`snap-start shrink-0 lg:shrink text-left flex items-center gap-4 px-4 py-3.5 rounded-2xl border transition-all ${idx===active?'bg-[#2A1A12] text-white border-[#2A1A12] shadow-lg':'bg-white border-[#EFE4D2] text-[#2A1A12] hover:border-[#2A1A12]/20'}`}
+                    className={`snap-start shrink-0 lg:shrink text-left flex items-center gap-4 px-4 py-3.5 rounded-2xl border transition-all ${idx===active?'bg-[#7A1F2B] text-white border-[#7A1F2B] shadow-lg':'bg-white border-[#EFE4D2] text-[#2A1A12] hover:border-[#B54A2D]/50'}`}
                 >
                   <span className="w-11 h-11 rounded-xl overflow-hidden bg-white shrink-0 border border-black/5 p-1">
                     <img src={prod.image} alt={prod.name} className="w-full h-full object-contain"/>
                   </span>
                   <span className="min-w-[120px]">
                     <div className={`text-[14px] font-semibold leading-none ${idx===active?'text-white':'text-[#2A1A12]'}`}>{prod.name}</div>
+                    <div className={`hindi text-[13px] mt-1 ${idx===active?'text-white/75':'text-[#7A1F2B]'}`}>{prod.hindi}</div>
                     <div className={`text-xs ${idx===active?'text-white/60':'text-[#2A1A12]/50'}`}>{prod.category}</div>
                   </span>
                   {idx===active && <span className="ml-auto hidden lg:block text-white/70">●</span>}
@@ -55,6 +56,7 @@ export default function InteractiveShowcase(){
                 <div className="p-7 lg:p-9 flex flex-col">
                   <div className="w-10 h-1 rounded-full" style={{background:p.accent}}/>
                   <h4 className="mt-4 font-serif text-[32px] leading-none tracking-[-0.02em] text-[#2A1A12]">{p.name}</h4>
+                  <div className="hindi text-[#7A1F2B] text-[21px] mt-1">{p.hindi}</div>
                   <div className="text-[11px] tracking-[0.14em] uppercase font-semibold text-[#6B3A1E] mt-1">{p.category}</div>
                   <p className="mt-4 text-[14.5px] leading-7 text-[#2A1A12]/70">{p.description}</p>
                   <div className="mt-5 flex flex-wrap gap-2">

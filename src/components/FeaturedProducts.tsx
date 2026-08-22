@@ -7,7 +7,7 @@ export default function FeaturedProducts(){
     <section id="products" className="py-16 lg:py-24 bg-[#F7F1E8]">
       <div className="mx-auto max-w-[1280px] px-6 lg:px-8">
         <div className="max-w-3xl">
-          <div className="text-[11px] tracking-[0.2em] uppercase font-semibold text-[#6B3A1E]">Our Collection</div>
+          <div className="text-[11px] tracking-[0.2em] uppercase font-semibold text-[#6B3A1E]">Our Collection <span className="hindi tracking-normal text-[13px]">हमारी टोकरी</span></div>
           <h2 className="mt-3 font-serif text-[38px] lg:text-[48px] leading-[0.95] tracking-[-0.03em] text-[#2A1A12]">
             Naturally Better.<br/><span className="italic font-light text-[#65734D]">Traditionally Rooted.</span>
           </h2>
@@ -22,7 +22,7 @@ export default function FeaturedProducts(){
               whileInView={{opacity:1, y:0}}
               viewport={{once:true, margin:"-80px"}}
               transition={{delay: i*0.05, duration:0.5}}
-              className="group relative bg-white rounded-[24px] overflow-hidden border border-[#EFE4D2] hover:shadow-[0_18px_50px_rgba(42,26,18,0.10)] hover:-translate-y-1 transition-all duration-300"
+              className="group relative bg-white rounded-[4px] overflow-hidden border-2 border-[#B58A3A]/45 hover:shadow-[0_18px_50px_rgba(42,26,18,0.10)] hover:-translate-y-1 transition-all duration-300 before:absolute before:inset-[6px] before:pointer-events-none before:border before:border-[#B58A3A]/25"
             >
               <div className="relative h-[260px] overflow-hidden flex items-center justify-center p-6" style={{background: p.accentSoft}}>
                 <img src={p.image} alt={p.name} className="w-full h-full object-contain drop-shadow-[0_8px_20px_rgba(0,0,0,0.10)] group-hover:scale-105 transition duration-700"/>
@@ -33,7 +33,9 @@ export default function FeaturedProducts(){
                 </div>
               </div>
               <div className="p-6">
+                <div className="h-px bg-[#B58A3A]/35 mb-4" />
                 <h3 className="font-serif text-[22px] leading-none tracking-[-0.02em] text-[#2A1A12]">{p.name}</h3>
+                <div className="hindi text-[#7A1F2B] text-[17px] mt-1">{p.hindi}</div>
                 <p className="mt-2 text-[13.5px] leading-6 text-[#2A1A12]/60 line-clamp-2">{p.description}</p>
                 <div className="mt-4 flex items-center justify-between">
                   <span className="text-[11px] tracking-[0.12em] uppercase font-semibold text-[#6B3A1E]">{p.weight}</span>
