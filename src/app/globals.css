@@ -23,7 +23,10 @@
   --color-dark: var(--dark);
 }
 
-* { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
 html, body { overflow-x: hidden; }
 body {
   background: var(--bg);

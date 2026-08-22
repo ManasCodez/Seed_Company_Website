@@ -21,8 +21,8 @@ export default function InteractiveShowcase(){
                   onClick={()=>setActive(idx)}
                   className={`snap-start shrink-0 lg:shrink text-left flex items-center gap-4 px-4 py-3.5 rounded-2xl border transition-all ${idx===active?'bg-[#2A1A12] text-white border-[#2A1A12] shadow-lg':'bg-white border-[#EFE4D2] text-[#2A1A12] hover:border-[#2A1A12]/20'}`}
                 >
-                  <span className="w-11 h-11 rounded-xl overflow-hidden bg-[#F7F1E8] shrink-0 border border-black/5">
-                    <img src={prod.image} alt={prod.name} className="w-full h-full object-cover"/>
+                  <span className="w-11 h-11 rounded-xl overflow-hidden bg-white shrink-0 border border-black/5 p-1">
+                    <img src={prod.image} alt={prod.name} className="w-full h-full object-contain"/>
                   </span>
                   <span className="min-w-[120px]">
                     <div className={`text-[14px] font-semibold leading-none ${idx===active?'text-white':'text-[#2A1A12]'}`}>{prod.name}</div>
@@ -45,9 +45,8 @@ export default function InteractiveShowcase(){
                 transition={{duration:0.45}}
                 className="rounded-[28px] overflow-hidden border border-[#EFE4D2] bg-white shadow-[0_16px_50px_rgba(42,26,18,0.08)] grid lg:grid-cols-[1.1fr_0.9fr]"
               >
-                <div className="relative h-[320px] lg:h-auto min-h-[380px]" style={{background: p.accentSoft}}>
-                  <img src={p.image} alt={p.name} className="absolute inset-0 w-full h-full object-cover"/>
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/25 to-transparent"/>
+                <div className="relative h-[380px] lg:h-auto min-h-[420px] flex items-center justify-center p-8 lg:p-10" style={{background: p.accentSoft}}>
+                  <img src={p.image} alt={p.name} className="w-full h-full object-contain drop-shadow-[0_16px_32px_rgba(0,0,0,0.16)] max-h-[360px]"/>
                   <div className="absolute bottom-4 left-4 right-4 flex gap-2 flex-wrap">
                     {p.highlights?.map(h=> <span key={h} className="px-3 py-1.5 rounded-full bg-white/90 backdrop-blur text-[11px] font-semibold text-[#2A1A12]">{h}</span>)}
                   </div>
@@ -62,8 +61,8 @@ export default function InteractiveShowcase(){
                     {p.benefits.map(b=> <span key={b} className="px-3 py-1.5 rounded-full border text-xs font-semibold" style={{borderColor:p.accent, color:p.accent, background:`${p.accent}10`}}>{b}</span>)}
                   </div>
                   <div className="mt-auto pt-6 flex gap-3">
-                    <a href="#products" className="flex-1 h-11 rounded-full bg-[#2A1A12] text-white grid place-items-center text-[13px] tracking-[0.08em] uppercase font-semibold">Add to Cart</a>
-                    <span className="h-11 px-5 rounded-full border border-[#EFE4D2] grid place-items-center text-sm font-semibold text-[#2A1A12]">{p.weight}</span>
+                    <span className="h-11 px-5 rounded-full border border-[#EFE4D2] bg-[#F7F1E8] grid place-items-center text-sm font-semibold text-[#2A1A12]">{p.weight}</span>
+                    <span className="h-11 px-5 rounded-full bg-white border border-[#EFE4D2] grid place-items-center text-xs font-medium text-[#2A1A12]/60">Display Only</span>
                   </div>
                   <div className="mt-4 text-xs text-[#2A1A12]/50">Hygienically packed • Quality checked • Farm to table</div>
                 </div>

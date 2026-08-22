@@ -9,7 +9,7 @@ export default function CTA(){
             <h2 className="font-serif text-[32px] lg:text-[44px] leading-[0.95] tracking-[-0.03em]">Bring Home the <span className="italic font-light text-[#EFE4D2]">Goodness of Tradition.</span></h2>
             <p className="mt-4 text-white/70 leading-7">Explore our collection of naturally wholesome products — from lotus ponds of Bihar to mustard fields of Rajasthan.</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#products" className="h-12 px-8 rounded-full bg-[#B98A3D] text-white inline-flex items-center text-[13px] tracking-[0.08em] uppercase font-semibold hover:bg-[#C87522] transition">Shop Our Products</a>
+              <a href="#products" className="h-12 px-8 rounded-full bg-[#B98A3D] text-white inline-flex items-center text-[13px] tracking-[0.08em] uppercase font-semibold hover:bg-[#C87522] transition">Explore Collection</a>
               <a href="#contact" className="h-12 px-8 rounded-full border border-white/20 bg-white/10 backdrop-blur inline-flex items-center text-[13px] tracking-[0.08em] uppercase font-semibold hover:bg-white hover:text-[#2A1A12] transition">Contact Us</a>
             </div>
           </div>

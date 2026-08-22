@@ -22,7 +22,7 @@ export const products: Product[] = [
     weight: "150g • 300g",
     accent: "#B98A3D",
     accentSoft: "#FFF3D6",
-    image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/axonfbb0/image/upload/v1787390666/makhana.png",
     origin: "Bihar • Mithila",
     highlights: ["Premium Grade","Naturally Wholesome","Lotus Harvest"]
   },
@@ -35,7 +35,7 @@ export const products: Product[] = [
     weight: "250g • 500g",
     accent: "#6B3A1E",
     accentSoft: "#F3E0C8",
-    image: "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=800&q=80&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/axonfbb0/image/upload/v1787390666/flaxseed.png",
     origin: "Madhya Pradesh",
     highlights: ["Cold Cleaned","Copper Warmth","Whole Seeds"]
   },
@@ -48,7 +48,7 @@ export const products: Product[] = [
     weight: "250g • 500g",
     accent: "#C87522",
     accentSoft: "#FFEBD1",
-    image: "https://images.unsplash.com/photo-1506368083636-6defb67639a7?w=800&q=80&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/axonfbb0/image/upload/v1787390667/sesame_seeds.png",
     origin: "Rajasthan • Gujarat",
     highlights: ["Unhulled & Hulled","Stone Cleaned","Aromatic"]
   },
@@ -61,7 +61,7 @@ export const products: Product[] = [
     weight: "200g • 400g",
     accent: "#65734D",
     accentSoft: "#E3EAD8",
-    image: "https://images.unsplash.com/photo-1505575967455-362e9397d4dd?w=800&q=80&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/axonfbb0/image/upload/v1787390667/pumpkin_seeds.png",
     origin: "Central India",
     highlights: ["Pepitas Grade","Olive Glow","Salt-Free"]
   },
@@ -74,7 +74,7 @@ export const products: Product[] = [
     weight: "150g • 300g",
     accent: "#3E2A18",
     accentSoft: "#EDE0CB",
-    image: "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=800&q=80&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/axonfbb0/image/upload/v1787391752/mustard_seeds.png",
     origin: "Rajasthan • Punjab",
     highlights: ["Bold Black","Cold Press Ready","Farm Aroma"]
   },
@@ -87,7 +87,7 @@ export const products: Product[] = [
     weight: "500g • 1kg",
     accent: "#4A2E18",
     accentSoft: "#F1DDC2",
-    image: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&q=80&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/axonfbb0/image/upload/v1787390666/kala_chana.png",
     origin: "Madhya Pradesh",
     highlights: ["Desi Variety","Stone Ground Choice","Slow Dried"]
   },
@@ -100,7 +100,7 @@ export const products: Product[] = [
     weight: "300g • 600g",
     accent: "#B98A3D",
     accentSoft: "#FFF6DE",
-    image: "https://images.unsplash.com/photo-1512621776952-a57141f2eefd?w=800&q=80&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/axonfbb0/image/upload/v1787390685/sattu.png",
     origin: "Bihar • Uttar Pradesh",
     highlights: ["Chana Sattu","Wood-Roasted","Fine Sieved"]
   },

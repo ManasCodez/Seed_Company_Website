@@ -47,12 +47,8 @@ export default function Navbar() {
           <button aria-label="Search" className="w-9 h-9 rounded-full border border-[#2A1A12]/10 grid place-items-center hover:bg-[#2A1A12] hover:text-white transition-colors">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"><circle cx="11" cy="11" r="7"/><path d="M20 20 17 17"/></svg>
           </button>
-          <button aria-label="Cart" className="w-9 h-9 rounded-full border border-[#2A1A12]/10 grid place-items-center hover:bg-[#2A1A12] hover:text-white transition-colors relative">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M6 6h15l-1.5 9h-13z"/><path d="M6 6 5 2H2"/><circle cx="9" cy="20" r="1.8"/><circle cx="18" cy="20" r="1.8"/></svg>
-            <span className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[#C87522] text-white text-[10px] grid place-items-center font-bold">2</span>
-          </button>
-          <a href="#products" className="hidden sm:inline-flex h-9 px-6 rounded-full bg-[#2A1A12] text-[#F7F1E8] text-[13px] tracking-[0.08em] uppercase font-semibold items-center hover:bg-[#6B3A1E] transition-colors">
-            Shop Now
+          <a href="#contact" className="hidden sm:inline-flex h-9 px-6 rounded-full bg-[#2A1A12] text-[#F7F1E8] text-[13px] tracking-[0.08em] uppercase font-semibold items-center hover:bg-[#6B3A1E] transition-colors">
+            Contact Us
           </a>
           <button onClick={()=>setOpen(!open)} className="lg:hidden w-9 h-9 rounded-full bg-[#2A1A12] text-white grid place-items-center">
             <span className="space-y-1 block">
@@ -69,7 +65,7 @@ export default function Navbar() {
           <motion.div initial={{height:0, opacity:0}} animate={{height:"auto", opacity:1}} exit={{height:0, opacity:0}} className="lg:hidden overflow-hidden bg-[#FFFBF2] border-t border-[#EFE4D2]">
             <div className="px-6 py-6 flex flex-col gap-4">
               {links.map(l=> <a key={l.label} href={l.href} onClick={()=>setOpen(false)} className="text-[14px] tracking-[0.08em] uppercase font-medium text-[#2A1A12]">{l.label}</a>)}
-              <a href="#products" className="mt-2 h-11 rounded-full bg-[#2A1A12] text-white grid place-items-center text-[13px] tracking-[0.08em] uppercase font-semibold">Shop Now</a>
+              <a href="#contact" onClick={()=>setOpen(false)} className="mt-2 h-11 rounded-full bg-[#2A1A12] text-white grid place-items-center text-[13px] tracking-[0.08em] uppercase font-semibold">Contact Us</a>
             </div>
           </motion.div>
         )}

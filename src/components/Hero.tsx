@@ -31,7 +31,7 @@ export default function Hero() {
 
             <motion.div initial={{opacity:0,y:10}} animate={{opacity:1,y:0}} transition={{delay:0.35}} className="mt-8 flex flex-wrap gap-4">
               <a href="#products" className="h-12 px-8 rounded-full bg-[#2A1A12] text-[#F7F1E8] inline-flex items-center gap-2 text-[13px] tracking-[0.08em] uppercase font-semibold hover:bg-[#6B3A1E] transition-colors">
-                Explore Products <span>→</span>
+                View Collection <span>→</span>
               </a>
               <a href="#story" className="h-12 px-8 rounded-full border border-[#2A1A12]/15 bg-white/60 backdrop-blur inline-flex items-center text-[13px] tracking-[0.08em] uppercase font-semibold text-[#2A1A12] hover:bg-white transition">
                 Our Story
@@ -53,16 +53,13 @@ export default function Hero() {
           <div className="lg:col-span-6 relative">
             <div className="relative mx-auto max-w-[560px] aspect-[1.05/1] lg:aspect-[1/1]">
               {/* main card with product bowls */}
-              <motion.div initial={{opacity:0, scale:0.98, y:10}} animate={{opacity:1, scale:1, y:0}} transition={{duration:0.8, delay:0.2}} className="absolute inset-0 rounded-[32px] bg-white shadow-[0_20px_80px_rgba(42,26,18,0.14)] overflow-hidden border border-[#EFE4D2]">
-                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=80&auto=format&fit=crop" alt="Premium Indian bowls composition with makhana and seeds" className="w-full h-full object-cover"/>
-                <div className="absolute inset-0 bg-gradient-to-t from-[#2A1A12]/18 via-transparent to-transparent"/>
-                {/* inner floating seeds decoration */}
-                <div className="absolute bottom-0 inset-x-0 h-24 bg-gradient-to-t from-white/90 to-transparent"/>
+              <motion.div initial={{opacity:0, scale:0.98, y:10}} animate={{opacity:1, scale:1, y:0}} transition={{duration:0.8, delay:0.2}} className="absolute inset-0 rounded-[32px] bg-white shadow-[0_20px_80px_rgba(42,26,18,0.14)] overflow-hidden border border-[#EFE4D2] flex items-center justify-center p-6 lg:p-8">
+                <img src="https://res.cloudinary.com/axonfbb0/image/upload/v1787391577/mix.png" alt="DesiTokri premium mix - assortment of natural Indian products" className="w-full h-full object-contain drop-shadow-[0_12px_28px_rgba(0,0,0,0.12)]"/>
               </motion.div>
 
               {/* secondary floating cards */}
               <motion.div initial={{y:20, opacity:0}} animate={{y:0, opacity:1}} transition={{delay:0.5, duration:0.7}} className="absolute -left-4 sm:-left-8 top-[18%] bg-white rounded-2xl shadow-[0_12px_40px_rgba(42,26,18,0.14)] p-3 flex items-center gap-3 border border-[#EFE4D2]">
-                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=80&auto=format&fit=crop" alt="Makhana" className="w-14 h-14 rounded-xl object-cover"/>
+                <img src="https://res.cloudinary.com/axonfbb0/image/upload/v1787390666/makhana.png" alt="Makhana" className="w-14 h-14 rounded-xl object-contain bg-white p-1"/>
                 <div>
                   <div className="text-[11px] tracking-[0.14em] uppercase text-[#6B3A1E]/70 font-semibold">Makhana</div>
                   <div className="text-sm font-semibold text-[#2A1A12]">Lotus Popped</div>
